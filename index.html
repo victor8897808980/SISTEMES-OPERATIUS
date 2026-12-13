@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Treball sobre els sistemes operatius: definició, funcions, capes i famílies de Linux.">
+  <title>Els sistemes operatius</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero" id="inici">
+    <nav class="nav">
+      <a class="brand" href="#inici">SO<span>.</span></a>
+      <div class="nav-links">
+        <a href="#definicio">Què és?</a>
+        <a href="#capes">Capes</a>
+        <a href="#linux">Linux</a>
+      </div>
+    </nav>
+    <div class="hero-content">
+      <p class="eyebrow">INFORMÀTICA · 4t ESO</p>
+      <h1>Els sistemes<br><span>operatius</span></h1>
+      <p class="intro">El programari que fa possible que l'ordinador, les aplicacions i les persones treballin junts.</p>
+      <a class="button" href="#definicio">Comença a explorar <span>↓</span></a>
+    </div>
+    <div class="hero-decoration" aria-hidden="true">SO</div>
+  </header>
+
+  <main>
+    <section class="section" id="definicio">
+      <div class="section-heading">
+        <p class="eyebrow">01 / CONCEPTE</p>
+        <h2>Què és un sistema operatiu?</h2>
+      </div>
+      <div class="definition-grid">
+        <div>
+          <p class="lead">Un sistema operatiu (SO) és el programari principal d'un ordinador o dispositiu electrònic. Gestiona el maquinari i proporciona serveis als programes d'aplicació.</p>
+          <p>És, en essència, l'intermediari entre l'usuari, les aplicacions i el maquinari. Sense ell, cada programa hauria de comunicar-se directament amb els components físics de l'ordinador, cosa que seria molt complexa.</p>
+        </div>
+        <aside class="fact-card">
+          <span class="fact-icon">↔</span>
+          <h3>La seva posició</h3>
+          <p>El sistema operatiu se situa entre les aplicacions i el maquinari, i permet que l'usuari utilitzi l'equip de manera senzilla i segura.</p>
+        </aside>
+      </div>
+
+      <h3 class="subheading">Funcions principals</h3>
+      <div class="function-grid">
+        <article class="function-card"><span>01</span><h3>Processos</h3><p>Decideix quins programes s'executen i quan, i reparteix el temps del processador.</p></article>
+        <article class="function-card"><span>02</span><h3>Memòria</h3><p>Assigna i allibera memòria RAM als diferents programes.</p></article>
+        <article class="function-card"><span>03</span><h3>Fitxers</h3><p>Organitza les dades en fitxers i carpetes mitjançant sistemes de fitxers.</p></article>
+        <article class="function-card"><span>04</span><h3>Dispositius</h3><p>Controla el teclat, la pantalla, els discs, les impressores i la xarxa.</p></article>
+        <article class="function-card"><span>05</span><h3>Seguretat</h3><p>Gestiona els usuaris, els permisos i els accessos al sistema.</p></article>
+        <article class="function-card"><span>06</span><h3>Interfície</h3><p>Permet interactuar amb l'equip amb finestres i icones o amb una línia d'ordres.</p></article>
+      </div>
+
+      <h3 class="subheading">Alguns exemples</h3>
+      <div class="examples">
+        <div><strong>Ordinadors i servidors</strong><p>Windows · macOS · Linux · Unix</p></div>
+        <div><strong>Dispositius mòbils</strong><p>Android · iOS</p></div>
+        <div><strong>Altres dispositius</strong><p>Sistemes incrustats i sistemes de temps real (RTOS)</p></div>
+      </div>
+    </section>
+
+    <section class="section dark-section" id="capes">
+      <div class="section-heading">
+        <p class="eyebrow">02 / ORGANITZACIÓ</p>
+        <h2>Esquema de capes</h2>
+        <p class="section-description">El sistema operatiu connecta les persones i els programes amb els components físics de l'ordinador.</p>
+      </div>
+      <div class="layers" aria-label="Esquema de capes d'un sistema informàtic">
+        <div class="layer user-layer"><span>04</span><div><strong>USUARI</strong><small>La persona que utilitza l'equip</small></div></div>
+        <div class="layer app-layer"><span>03</span><div><strong>APLICACIONS</strong><small>Navegador, videojocs, editor de text...</small></div></div>
+        <div class="layer os-layer"><span>02</span><div><strong>SISTEMA OPERATIU</strong><small>Gestiona recursos i comunica les capes</small></div></div>
+        <div class="layer hardware-layer"><span>01</span><div><strong>MAQUINARI (HARDWARE)</strong><small>CPU, memòria RAM, disc, pantalla, teclat...</small></div></div>
+      </div>
+      <p class="layers-note">La informació i les ordres passen entre aquestes capes. El sistema operatiu facilita aquesta comunicació.</p>
+    </section>
+
+    <section class="section" id="linux">
+      <div class="section-heading">
+        <p class="eyebrow">03 / PROGRAMARI LLIURE</p>
+        <h2>Famílies de Linux</h2>
+        <p class="section-description">Linux és el nucli (kernel) d'un sistema operatiu. Les distribucions combinen aquest nucli amb eines i aplicacions.</p>
+      </div>
+      <div class="linux-intro">
+        <div class="linux-mark">🐧</div>
+        <div><h3>Què és una distribució?</h3><p>Una distribució de Linux és un sistema complet basat en el nucli Linux. N'hi ha moltes, amb objectius i eines diferents.</p></div>
+      </div>
+      <div class="distro-grid">
+        <article class="distro-card">
+          <div class="distro-top ubuntu">U</div>
+          <div class="distro-content"><p class="tag">FAMÍLIA DEBIAN</p><h3>Ubuntu</h3><p>Distribució coneguda, pensada per ser fàcil d'utilitzar en ordinadors personals i també en servidors.</p></div>
+        </article>
+        <article class="distro-card">
+          <div class="distro-top debian">D</div>
+          <div class="distro-content"><p class="tag">FAMÍLIA DEBIAN</p><h3>Debian</h3><p>Distribució comunitària coneguda per la seva estabilitat i pel seu gran repositori de programari.</p></div>
+        </article>
+        <article class="distro-card">
+          <div class="distro-top fedora">F</div>
+          <div class="distro-content"><p class="tag">FAMÍLIA RED HAT</p><h3>Fedora</h3><p>Distribució que incorpora tecnologies recents i està vinculada a l'ecosistema de Red Hat.</p></div>
+        </article>
+        <article class="distro-card">
+          <div class="distro-top arch">A</div>
+          <div class="distro-content"><p class="tag">FAMÍLIA INDEPENDENT</p><h3>Arch Linux</h3><p>Distribució flexible i minimalista, orientada a persones que volen configurar el sistema al seu gust.</p></div>
+        </article>
+      </div>
+      <p class="small-note">Aquests són exemples de distribucions; existeixen moltes altres variants de Linux.</p>
+    </section>
+
+    <section class="closing">
+      <p class="eyebrow">EN RESUM</p>
+      <h2>El sistema operatiu és el pont entre l'usuari i la màquina.</h2>
+      <p>Organitza els recursos, facilita l'ús dels dispositius i permet executar aplicacions de manera coordinada.</p>
+      <a href="#inici" class="back-top">Torna a l'inici ↑</a>
+    </section>
+  </main>
+  <footer><span>Treball d'informàtica · 4t ESO</span><span>Sistemes operatius</span></footer>
+</body>
+</html>
